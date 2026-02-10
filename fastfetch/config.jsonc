@@ -1,0 +1,30 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "host",
+    "kernel",
+    "uptime",
+    "shell",
+    "de",
+    "font",
+    "terminal",
+    "terminalfont",
+    "cpu",
+    "gpu",
+    "memory",
+    "datetime",
+    "break",
+    "colors"
+  ],
+  "logo": {
+    	"source": "~/.config/fastfetch/joker.txt",
+    	"type": "file",
+    	"height": 16,
+    	"padding": {
+    		"top": 0
+    	}
+    	}
+}
